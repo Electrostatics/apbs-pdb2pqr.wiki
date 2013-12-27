@@ -1,2 +1,3 @@
-Welcome to the apbs-pdb2pqr wiki!
-[[Biomolecular electrostatics software]]
+== Biomolecular electrostatics software ==
+
+This is a placeholder for [[APBS]] and [[PDB2PQR]] documentation.
