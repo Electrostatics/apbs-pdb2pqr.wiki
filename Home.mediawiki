@@ -1,2 +1,2 @@
 Welcome to the apbs-pdb2pqr wiki!
-[Test page]
+[[Biomolecular electrostatics software]]
