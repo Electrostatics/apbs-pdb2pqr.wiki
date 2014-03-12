@@ -1,3 +1,2 @@
 == Biomolecular electrostatics software ==
-
-This is a placeholder for [[APBS]] and [[PDB2PQR]] documentation.
+We will put **exciting meeting notes** here.
