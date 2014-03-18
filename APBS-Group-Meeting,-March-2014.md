@@ -35,6 +35,7 @@ Bugs/features – prioritize?
 
 ####Tuesday Afternoon, part 1 (2:30 – 3, no Nathan?):  
 *Roadmap for incremental merging  
+![white board:](https://github.com/Electrostatics/apbs-pdb2pqr/blob/gh-pages/img/tube.png)
 *Priorities – get releases out:  PDB2PQR 1.9 & APBS 1.5  
 
 ####Tuesday Afternoon, part 2 (3:00-4:00):
