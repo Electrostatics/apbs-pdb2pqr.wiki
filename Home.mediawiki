@@ -1,2 +1,0 @@
-== Biomolecular electrostatics software ==
-Link to another page:  [Visualization Goals]
