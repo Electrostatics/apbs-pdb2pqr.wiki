@@ -11,7 +11,7 @@ Finish up PDB2PKA integration with PDB2PQR (Some will role over to next sprint)
   * Need to understand how titration curve is generated.
   * What does it do when we cross 0.5 more than once?
   * Setup debug environment on Mac.
-* Fix output of PDB2PKA to only be verbose on request
+* ~~Fix output of PDB2PKA to only be verbose on request~~
 * Test it!
 
 V. A. C. A. TION.
