@@ -8,6 +8,9 @@ Finish up PDB2PKA integration with PDB2PQR (Some will role over to next sprint)
 * ~~Validate ligand support~~
 * Reformat titration curve output for easier ingest.
 * Get spec from Nathan on how to use tritration curve data in PDB2PKA.
+  * Need to understand how titration curve is generated.
+  * What does it do when we cross 0.5 more than once?
+  * Setup debug environment on Mac.
 * Fix output of PDB2PKA to only be verbose on request
 * Test it!
 
@@ -18,7 +21,7 @@ V. A. C. A. TION.
 Work with Keith to get APBS lib building again.
 * Test on all target platforms
 
-Finish roll over.
+Finish roll over from last sprint.
 
 Will be tied up with other projects. Should have 50% availability.
 
