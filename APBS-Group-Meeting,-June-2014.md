@@ -1,6 +1,4 @@
-#June 17th meeting notes
-
-#APBS release discussion
+###APBS release discussion
 
 1.4.1 release targets:
 - osx – mavericks
