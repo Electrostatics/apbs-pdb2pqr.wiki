@@ -1,7 +1,8 @@
 2 Week Sprints...  Ready, set, go!
 
-[Kyle](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Kyle%27s-Work-Plan)
-[Ryan](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Ryan%s-Way-Cool-Web)
+Team:
+- [Kyle](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Kyle%27s-Work-Plan)
+- [Ryan](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Ryan%s-Way-Cool-Web)
 
 ##7/8 - 7/22 Sprint
 
