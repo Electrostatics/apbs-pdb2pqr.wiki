@@ -1,4 +1,7 @@
 ![APBS Version 2.0 Beta](http://upload.wikimedia.org/wikipedia/en/f/f9/Death_star1.png)
+
+(Can someone please Photoshop long flowing hair onto this picture?)
+
 # Keith's Work Plan
 
 ## Sprint for 6/24 - 7/8 Sprint
