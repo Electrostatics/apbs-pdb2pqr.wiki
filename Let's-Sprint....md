@@ -2,21 +2,9 @@
 
 Team:
 - [Kyle](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Kyle%27s-Work-Plan)
-- [Ryan](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Ryan%s-Way-Cool-Web)
+- [Ryan](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Ryan%27s-Way-Cool-Web)
+- [Keith](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Keith%27s-Death-Star)
+- [Minju](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Minju%27s-Summer-Plans)
+- [Liz](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Liz%27s-Todo-List)
+- [Emily](https://github.com/Electrostatics/apbs-pdb2pqr/wiki/Emily%27s-Cool-Experiments)
 
-##7/8 - 7/22 Sprint
-
-
-##6/24 - 7/8 Sprint
-
-###Keith
-- do this
-- do that
-
-###Kyle
-- also do this
-- then also do that
-
-###Ryan
-- look at this
-- look at that
