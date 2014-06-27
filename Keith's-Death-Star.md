@@ -1,4 +1,4 @@
-![APBS Version 2.0 Beta](http://upload.wikimedia.org/wikipedia/en/f/f9/Death_star1.png)
+:metal: ![APBS Version 2.0 Beta](http://upload.wikimedia.org/wikipedia/en/f/f9/Death_star1.png) :metal:
 
 I wish they had done a better job of hiding the emoji feature.
 >:grinning: We'll have to be careful to not be accused of enjoying ourselves too much!  :innocent:
@@ -9,7 +9,7 @@ I wish they had done a better job of hiding the emoji feature.
 
 ## Sprint for 6/24 - 7/8 Sprint
 ### Release APBS 1.4.1
-- [ ] Close issues
+- [ ] Close issues (see below)
 - [ ] Create release branch
 - [ ] Build binary releases for
        * Linux
