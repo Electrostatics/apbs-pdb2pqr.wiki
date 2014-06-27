@@ -1,9 +1,11 @@
 ![APBS Version 2.0 Beta](http://upload.wikimedia.org/wikipedia/en/f/f9/Death_star1.png)
 
-(Can someone please Photoshop long flowing hair onto this picture?)
-(LOL!!!)
+I wish they had done a better job of hiding the emoji feature.
+>:grinning: We'll have to be careful to not be accused of enjoying ourselves too much!  :innocent:
+>>(Can someone please Photoshop long flowing hair onto this picture?)  
 
 # Keith's Work Plan
+*Still needs work, but I've made a start.*
 
 ## Sprint for 6/24 - 7/8 Sprint
 ### Release APBS 1.4.1
