@@ -23,6 +23,7 @@ I wish they had done a better job of hiding the emoji feature.
 
 #### Extant Issues
 - [ ] [Geoflow Test Failure](https://github.com/Electrostatics/apbs-pdb2pqr/issues/40)
+- [ ] #40 (this acts like it wants to work, but it does not :confounded:)
 - [ ] [FEM tests are AWOL](https://github.com/Electrostatics/apbs-pdb2pqr/issues/41)
 - [ ] [APBS 1.4 major regressions](https://github.com/Electrostatics/apbs-pdb2pqr/issues/50)
 
