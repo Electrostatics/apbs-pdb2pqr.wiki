@@ -8,10 +8,8 @@
 - [ ] ~~PDB2PQR Installation instructions #133  http://electrostatics.github.io/apbs-pdb2pqr/docs/pdb2pqr-installation/
      to match:
      http://www.poissonboltzmann.org/pdb2pqr/user-guide/installation-and-availability~~
-- [ ] PDB2PQR FAQs
-     https://github.com/Electrostatics/apbs-pdb2pqr/issues/129
-     to match:
-     http://electrostatics.github.io/apbs-pdb2pqr/docs/pdb2pqr-faq/
+- [ ] ~~PDB2PQR FAQs: https://github.com/Electrostatics/apbs-pdb2pqr/issues/129
+     to match: http://electrostatics.github.io/apbs-pdb2pqr/docs/pdb2pqr-faq/~~
 - [ ] In "accessing the software" change location of "skip to the Run PDB2PQR" #127 --> This link should point to "Getting structures ready"
 - [ ] https://github.com/Electrostatics/electrostatics.github.io/issues
      to get content from these two pages: 
