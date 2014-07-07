@@ -5,10 +5,9 @@
 - [ ] ~~Change "Contributing" to "Contributors" #123~~
 - [ ] ~~Link FAQs to examples #119~~
 - [ ] ~~License migration #117~~
-- [ ] PDB2PQR Installation instructions #133 - [ ] 
-     http://electrostatics.github.io/apbs-pdb2pqr/docs/pdb2pqr-installation/
+- [ ] ~~PDB2PQR Installation instructions #133  http://electrostatics.github.io/apbs-pdb2pqr/docs/pdb2pqr-installation/
      to match:
-     http://www.poissonboltzmann.org/pdb2pqr/user-guide/installation-and-availability
+     http://www.poissonboltzmann.org/pdb2pqr/user-guide/installation-and-availability~~
 - [ ] PDB2PQR FAQs
      https://github.com/Electrostatics/apbs-pdb2pqr/issues/129
      to match:
