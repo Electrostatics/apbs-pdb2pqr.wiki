@@ -29,6 +29,7 @@ Will be tied up with other projects. Should have 50% availability.
 Work with intern to improve the one step build scripts.
 
 Prepare new version of PDB2PQR.
+ * Will contain band-aided PDB2PKA.
 
 ## Backlog 
 Rewrite of PDB2PKA 
