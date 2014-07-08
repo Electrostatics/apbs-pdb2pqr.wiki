@@ -4,7 +4,7 @@ TODO: link to associated issues.
 ## Sprint for 6/24 - 7/8 Sprint
 Finish up PDB2PKA integration with PDB2PQR (Some will role over to next sprint)
 * Clean up interface to PDB2PKA 
-* ~~Move output to a separate folder~~
+* ~~[Move output to a separate folder](https://github.com/Electrostatics/apbs-pdb2pqr/issues/145)~~
 * ~~Validate ligand support~~
 * Reformat titration curve output for easier ingest.
 * Get spec from Nathan on how to use tritration curve data in PDB2PKA.
