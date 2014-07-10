@@ -14,9 +14,8 @@ V. A. C. A. TION.
 * Out the week of July 4th
 
 ## Sprint for 7/8 - 7/22 Sprint
-Work with Keith to get APBS lib building again.
+* Work with Keith to get APBS lib building again.
 * Test on all target platforms
-
 * Reformat titration curve output for easier ingest.
 * Clean up interface to PDB2PKA.
 * Get spec from Nathan on how to use tritration curve data in PDB2PKA. (Met with Nathan, more to do)
