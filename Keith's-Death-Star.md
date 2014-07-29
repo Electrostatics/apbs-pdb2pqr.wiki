@@ -9,23 +9,23 @@ I wish they had done a better job of hiding the emoji feature.
 
 ## Sprint for 6/24 - 7/8 Sprint
 ### Release APBS 1.4.1
-- [ ] Close issues (see below)
-- [ ] Create release branch
-- [ ] Build binary releases for
+- [x] Close issues (see below)
+- [x] Create release branch
+- [x] Build binary releases for
        * Linux
        * OS X
        * Windows
-- [ ] Test binary builds on
+- [x] Test binary builds on
        * Linux
        * OS X
        * Windows
 - [ ] Upload releases to SourceForge
 
 #### Extant Issues
-- [ ] [Geoflow Test Failure](https://github.com/Electrostatics/apbs-pdb2pqr/issues/40)
-- [ ] #40 (this acts like it wants to work, but it does not :confounded:)
-- [ ] [FEM tests are AWOL](https://github.com/Electrostatics/apbs-pdb2pqr/issues/41)
-- [ ] [APBS 1.4 major regressions](https://github.com/Electrostatics/apbs-pdb2pqr/issues/50)
+- [x] [Geoflow Test Failure](https://github.com/Electrostatics/apbs-pdb2pqr/issues/40)
+- [x] #40 (this acts like it wants to work, but it does not :confounded:)
+- [x] [FEM tests are AWOL](https://github.com/Electrostatics/apbs-pdb2pqr/issues/41)
+- [x] [APBS 1.4 major regressions](https://github.com/Electrostatics/apbs-pdb2pqr/issues/50)
 
 *VACATION* -- sporadically out the week of July 4th
 
