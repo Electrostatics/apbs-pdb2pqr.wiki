@@ -1,7 +1,7 @@
 # Kyle's Work Plan
 TODO: link to associated issues.
 
-10/21 Sprint
+## 10/21 Sprint
 
 * Deploy PDB2PQR version 2.0.
   * Add PDB2PKA to web interface
