@@ -8,4 +8,5 @@ Note that the links point to APBS/PDB2PQR-specific content, if available.
 | Stack Exchange | The standard. | High barrier to creating a new community. | 
 | [LinkedIn](https://www.linkedin.com/grp/home?gid=8387976) | Widely used. | Not necessarily intended for this purpose.  Requires an account. | 
 | [Mendeley](https://www.mendeley.com/groups/7477211/electrostatics/) | Share references and questions. |  Requires an account. | 
-| [GitHub Wiki](https://github.com/Electrostatics/apbs-pdb2pqr/wiki) | It already exists.  We're already on GitHub. | Requires an account (I think). | 
+| [GitHub Wiki](https://github.com/Electrostatics/apbs-pdb2pqr/wiki) | It already exists.  We're already on GitHub. | Requires an account (I think). Requires organization? | 
+| [sympa at SCI](https://lists.sci.utah.edu/sympa/) | All the benefits or a standard mailing list without the .gov | Liz needs permission to set it up. | 
