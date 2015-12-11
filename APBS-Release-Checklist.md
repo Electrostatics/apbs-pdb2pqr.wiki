@@ -2,6 +2,6 @@
 * Update copyright date, if necessary
 * Update release number in CMakeLists.txt
 * Create installers for
-* * Windows
-* * OS X
+  * Windows
+  * OS X
 * Create Git tag
