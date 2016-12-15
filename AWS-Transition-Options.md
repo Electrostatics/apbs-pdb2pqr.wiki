@@ -1,0 +1,2 @@
+### Option One -- Continue to use Opal
+Yup.  We can do this, and I think that we should.  The reason is that I think that it will be the quickest path to getting this done.  We can get fancy later, should we decide that is neces
