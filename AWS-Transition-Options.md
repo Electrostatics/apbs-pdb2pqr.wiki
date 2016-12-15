@@ -13,7 +13,8 @@ This is where it gets interesting.  There is something called [StarCluster](http
 That's the part that will make this nice and easy.  Since StarCluster groks SGE, there should be a way to point Opal at it and it should "just work".
 
 ### Miscellany
-* I suspect that we may be able to run the HTTP/Opal box(en) inside of the VPC that StarCluster creates for us.
+* I suspect that we may be able to run the HTTP/Opal box(en) inside of the VPC that StarCluster creates for us
+* Google turned up this little [nugget](https://sourceforge.net/p/opaltoolkit/mailman/message/33262652/)
 
 ## Option Two -- Use AWS Simple Queue Service (SQS)
 Briefly, SQS is a queueing system wherein the receivers poll for work.  There are standard queues and FIFOs (I think the former will suffice), short and long polling (latter, methinks), with differing use cases and ramifications.  [RTFM](https://aws.amazon.com/sqs/).
